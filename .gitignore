@@ -1,0 +1,36 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+*credentials*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# run outputs and logs
+logs/
+logs_*/
+*.log
+*.nohup
+*.pid
+progress.jsonl
+ssmp_metrics*/
+outputs/
+output/
+scaling_*/
+
+# datasets and blinded coding material
+dataset/
+KEY*.json
+*.csv
+
+# backups
+*.bak*
+*.pre_*
+
+# neutral results folder
+results/
